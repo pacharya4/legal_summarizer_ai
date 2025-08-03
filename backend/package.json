@@ -1,0 +1,25 @@
+{
+  "name": "contract-summarizer",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "dev": "ts-node-dev --respawn src/index.ts"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "dotenv": "^10.x",
+    "express": "^4.x",
+    "mammoth": "^1.x",
+    "multer": "^1.x",
+    "openai": "^4.x",
+    "pdf-parse": "^1.x"
+  },
+  "devDependencies": {
+    "@types/cors": "^2.8.19",
+    "@types/express": "^4.x",
+    "@types/multer": "^2.0.0",
+    "@types/node": "^18.x",
+    "ts-node-dev": "^2.x",
+    "typescript": "^5.x"
+  }
+}
